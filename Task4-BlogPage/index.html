@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paras's Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Paras's Blog</h1>
+    <p>Tech insights, travel stories, and food finds—all in one place.</p>
+  </header>
+ 
+
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search by title..." />
+    <select id="categoryFilter">
+      <option value="All">All</option>
+      <option value="Tech">Tech</option>
+      <option value="Travel">Travel</option>
+      <option value="Food">Food</option>
+      <option value="Lifestyle">Lifestyle</option>
+    </select>
+  </section>
+
+  <section id="blogContainer" class="card-grid"></section>
+
+  <div class="pagination">
+    <button id="prevBtn">Previous</button>
+    <span id="pageIndicator">Page 1</span>
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Paras's Blog. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
